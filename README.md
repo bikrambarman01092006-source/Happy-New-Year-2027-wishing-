@@ -1,1 +1,1 @@
-Sonai, are you ok ? I love you so much . Tui amon akta meye jake niya ami swapno Dekhchi, ami vabi nai je ami kono meye ke niye swapno dekhbo. Ami amoni akhon chele chilam je kono meye ke biswas kortam na, r toke abiswas kortei pari na. You are my favourite person. Happy new year Dipa.
+
